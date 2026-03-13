@@ -1,0 +1,133 @@
+
+---Downloaded files---
+The import files for: Bold Blog were successfully downloaded!
+Initial max execution time = 30
+Files info:
+Site URL = https://glocalopportunities.com/blogs
+Data file = bold.xml
+Widget file = bold-widgets.json
+Customizer file = bold-customizer.dat
+Redux files:
+not defined!
+
+---Importing content---
+[WARNING] Could not find the author for comment #2
+[WARNING] Could not find the author for comment #3
+[WARNING] Could not find the author for comment #4
+[WARNING] Could not find the author for comment #5
+[WARNING] Could not find the author for comment #6
+[WARNING] Could not find the author for comment #7
+[WARNING] Could not find the author for comment #8
+[WARNING] Could not find the author for comment #9
+[WARNING] Could not find the author for comment #10
+[WARNING] Could not find the author for comment #11
+[WARNING] Could not find the author for comment #12
+[WARNING] Could not find the author for comment #13
+[WARNING] Could not find the author for comment #14
+[WARNING] Could not find the author for comment #15
+[WARNING] Could not find the author for comment #16
+[WARNING] Could not find the author for comment #17
+[WARNING] Could not find the author for comment #18
+[WARNING] Could not find the author for comment #19
+[WARNING] Could not find the author for comment #20
+[WARNING] Could not find the author for comment #21
+[WARNING] Could not find the author for comment #22
+[WARNING] Could not find the author for comment #23
+[WARNING] Could not find the author for comment #24
+[WARNING] Could not find the author for comment #25
+[WARNING] Could not find the author for comment #26
+[WARNING] Could not find the author for comment #27
+[WARNING] Could not find the author for comment #28
+[WARNING] Could not find the author for comment #29
+[WARNING] Could not find the author for comment #30
+[WARNING] Could not find the author for comment #31
+[WARNING] Could not find the author for comment #32
+[WARNING] Could not find the author for comment #33
+[WARNING] Could not find the author for comment #34
+[WARNING] Could not find the author for comment #45
+[WARNING] Could not find the author for comment #46
+[WARNING] Could not find the author for comment #47
+[WARNING] Could not find the author for comment #48
+[WARNING] Could not find the author for comment #49
+[WARNING] Could not find the author for comment #50
+[WARNING] Could not find the author for comment #51
+[WARNING] Could not find the author for comment #52
+[WARNING] Could not find the author for comment #53
+[WARNING] Could not find the author for comment #54
+[WARNING] Could not find the author for comment #55
+[WARNING] Could not find the author for comment #56
+[WARNING] Could not find the author for comment #57
+[WARNING] Could not find the author for comment #58
+[WARNING] Could not find the author for comment #59
+[WARNING] Could not find the author for comment #60
+[WARNING] Could not find the author for comment #61
+[WARNING] Could not find the author for comment #62
+[WARNING] Could not find the author for comment #63
+[WARNING] Could not find the author for comment #64
+[WARNING] Could not find the author for comment #65
+[WARNING] Could not find the author for comment #66
+[WARNING] Could not find the author for comment #67
+[WARNING] Could not find the author for comment #68
+[WARNING] Could not find the author for comment #69
+[WARNING] Could not find the author for comment #70
+[WARNING] Could not find the author for comment #71
+[WARNING] Could not find the author for comment #72
+[WARNING] Could not find the author for comment #73
+[WARNING] Could not find the author for comment #74
+[WARNING] Could not find the author for comment #75
+[WARNING] Could not find the author for comment #76
+[WARNING] Could not find the author for comment #77
+[WARNING] Could not find the author for comment #78
+[WARNING] Could not find the author for comment #79
+[WARNING] Could not find the author for comment #80
+[WARNING] Could not find the author for comment #81
+[WARNING] Could not find the author for comment #82
+[WARNING] Could not find the author for comment #83
+[WARNING] Could not find the author for comment #84
+[WARNING] Could not find the author for comment #85
+[WARNING] Could not find the author for comment #86
+[WARNING] Could not find the author for comment #87
+[WARNING] Could not find the author for comment #88
+[WARNING] Could not find the author for comment #89
+[WARNING] Could not find the author for comment #90
+[WARNING] Could not find the author for comment #91
+[WARNING] Could not find the author for comment #92
+[WARNING] Could not find the author for comment #93
+[WARNING] Could not find the author for comment #94
+[WARNING] Could not find the author for comment #95
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---Importing widgets---
+cs-1 : Sidebar does not exist in theme (moving widget to Inactive)
+
+Instagram - No Title - Imported to Inactive
+
+Main Sidebar : 
+
+Cheerup - Posts Slider - No Title - Imported
+Cheerup - About Widget - About - Imported
+CheerUp - Social Icons - Connect &amp; Follow - Imported
+Cheerup - Subscribe (MailChimp) - Newsletter - Imported
+Instagram - Instagram - Imported
+Cheerup - Posts List - Latest Posts - Imported
+Categories - Categories - Imported
+
+Split Sidebar - Top : 
+
+Cheerup - About Widget - About Shane Doe - Imported
+Cheerup - Call To Action Boxes - No Title - Imported
+
+Footer Widgets : 
+
+Cheerup - About Widget - About - Imported
+Cheerup - Posts List - Popular Posts - Imported
+Cheerup - Posts List - Latest Posts - Imported
+
+Footer Instagram : 
+
+Instagram - No Title - Imported
+
+

@@ -1,0 +1,76 @@
+##############################
+# ENABLE REWRITE ENGINE
+##############################
+RewriteEngine On
+
+
+############################################
+# 1️⃣ ALLOW BACKEND FORM FILES (IMPORTANT)
+############################################
+# Skip rewriting for PHP backend submit handlers
+RewriteRule ^(mail_contact|submit|form-handler|contact)\.php$ - [L]
+
+
+############################################
+# 2️⃣ FORCE HTTPS (SAFE)
+############################################
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+
+############################################
+# 3️⃣ REMOVE index.php FROM URL
+############################################
+RewriteCond %{THE_REQUEST} /index\.php [NC]
+RewriteRule ^index\.php$ / [R=301,L]
+
+
+############################################
+# 4️⃣ CLEAN URL → internally load .php
+############################################
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.+)$ $1.php [L]
+
+
+############################################
+# 5️⃣ REMOVE TRAILING SLASH
+############################################
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+
+############################################
+# 6️⃣ CUSTOM 404 PAGE
+############################################
+ErrorDocument 404 /404.php
+
+
+############################################
+# 7️⃣ CACHE CONTROL HEADERS
+############################################
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+
+    # Images
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+
+    # CSS + JS
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+
+    # Fonts
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+
+    # HTML
+    ExpiresByType text/html "access plus 1 hour"
+</IfModule>

@@ -1,0 +1,1665 @@
+# Copyright (C) 2023 ThemeSphere
+# This file is distributed under the ThemeForest Split.
+msgid ""
+msgstr ""
+"Project-Id-Version: CheerUp Core 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cheerup-core\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-11-22T00:18:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.7.0\n"
+"X-Domain: cheerup\n"
+
+#. Plugin Name of the plugin
+msgid "CheerUp Core"
+msgstr ""
+
+#. Description of the plugin
+msgid "Elements and core functionality for CheerUp Theme."
+msgstr ""
+
+#. Author of the plugin
+msgid "ThemeSphere"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://theme-sphere.com"
+msgstr ""
+
+#: cheerup-core.php:137
+msgctxt "Admin: Meta"
+msgid "Post Options"
+msgstr ""
+
+#: cheerup-core.php:145
+msgctxt "Admin: Meta"
+msgid "Page Options"
+msgstr ""
+
+#: cheerup-core.php:365
+msgctxt "Admin"
+msgid "Mega Menu"
+msgstr ""
+
+#: cheerup-core.php:370
+#: inc/blocks.php:93
+#: inc/blocks.php:418
+#: inc/blocks.php:444
+#: inc/blocks.php:460
+#: metaboxes/options/page.php:37
+msgctxt "Admin"
+msgid "Disabled"
+msgstr ""
+
+#: cheerup-core.php:371
+#: inc/blocks.php:419
+#: inc/blocks.php:443
+#: inc/blocks.php:459
+#: metaboxes/options/page.php:38
+msgctxt "Admin"
+msgid "Enabled"
+msgstr ""
+
+#: cheerup-core.php:388
+msgctxt "Admin"
+msgid "Facebook URL"
+msgstr ""
+
+#: cheerup-core.php:389
+msgctxt "Admin"
+msgid "Twitter URL"
+msgstr ""
+
+#: cheerup-core.php:390
+msgctxt "Admin"
+msgid "Instagram URL"
+msgstr ""
+
+#: cheerup-core.php:391
+msgctxt "Admin"
+msgid "Pinterest URL"
+msgstr ""
+
+#: cheerup-core.php:392
+msgctxt "Admin"
+msgid "BlogLovin URL"
+msgstr ""
+
+#: cheerup-core.php:393
+msgctxt "Admin"
+msgid "Dribble URL"
+msgstr ""
+
+#: cheerup-core.php:394
+msgctxt "Admin"
+msgid "LinkedIn URL"
+msgstr ""
+
+#: cheerup-core.php:395
+msgctxt "Admin"
+msgid "Tumblr URL"
+msgstr ""
+
+#: inc/blocks.php:24
+msgctxt "Admin"
+msgid "-- None / Not Limited --"
+msgstr ""
+
+#: inc/blocks.php:44
+msgctxt "Admin"
+msgid "Number of Posts"
+msgstr ""
+
+#: inc/blocks.php:52
+msgctxt "Admin"
+msgid "Sort By"
+msgstr ""
+
+#: inc/blocks.php:54
+msgctxt "Admin"
+msgid "Published Date"
+msgstr ""
+
+#: inc/blocks.php:55
+msgctxt "Admin"
+msgid "Modified Date"
+msgstr ""
+
+#: inc/blocks.php:56
+msgctxt "Admin"
+msgid "Random"
+msgstr ""
+
+#: inc/blocks.php:57
+msgctxt "Admin"
+msgid "Comment Count"
+msgstr ""
+
+#: inc/blocks.php:58
+msgctxt "Admin"
+msgid "Alphabetical"
+msgstr ""
+
+#: inc/blocks.php:59
+#: widgets/widget-posts.php:281
+#: widgets/widget-slider.php:165
+msgctxt "Admin"
+msgid "Most Liked"
+msgstr ""
+
+#: inc/blocks.php:67
+msgctxt "Admin"
+msgid "Sort Order"
+msgstr ""
+
+#: inc/blocks.php:69
+msgctxt "Admin"
+msgid "Descending - Higher to lower (Latest First)"
+msgstr ""
+
+#: inc/blocks.php:70
+msgctxt "Admin"
+msgid "Ascending - Lower to Higher (Oldest First)"
+msgstr ""
+
+#: inc/blocks.php:78
+msgctxt "Admin"
+msgid "Heading  (Optional)"
+msgstr ""
+
+#: inc/blocks.php:79
+msgctxt "Admin"
+msgid "By default, the main selected category's name is used as the title."
+msgstr ""
+
+#: inc/blocks.php:87
+msgctxt "Admin"
+msgid "Heading Type"
+msgstr ""
+
+#: inc/blocks.php:88
+msgctxt "Admin"
+msgid "Use Small Headings for 1/3 columns. Default headings are good for full-width and half column blocks."
+msgstr ""
+
+#: inc/blocks.php:90
+msgctxt "Admin"
+msgid "Magazine Block"
+msgstr ""
+
+#: inc/blocks.php:91
+msgctxt "Admin"
+msgid "Magazine Block - Simple"
+msgstr ""
+
+#: inc/blocks.php:92
+msgctxt "Admin"
+msgid "Blog Style"
+msgstr ""
+
+#: inc/blocks.php:100
+msgctxt "Admin"
+msgid "Heading Color"
+msgstr ""
+
+#: inc/blocks.php:108
+msgctxt "Admin"
+msgid "View All Text (Optional)"
+msgstr ""
+
+#: inc/blocks.php:109
+msgctxt "Admin"
+msgid "If not empty, this text will show with heading link."
+msgstr ""
+
+#: inc/blocks.php:116
+msgctxt "Admin"
+msgid "Heading Link (Optional)"
+msgstr ""
+
+#: inc/blocks.php:117
+msgctxt "Admin"
+msgid "By default, the main selected category's link is used."
+msgstr ""
+
+#: inc/blocks.php:124
+msgctxt "Admin"
+msgid "Advanced: Offset"
+msgstr ""
+
+#: inc/blocks.php:125
+msgctxt "Admin"
+msgid "An offset can be used to skip first X posts from the results."
+msgstr ""
+
+#: inc/blocks.php:132
+msgctxt "Admin"
+msgid "From Category"
+msgstr ""
+
+#: inc/blocks.php:133
+msgctxt "Admin"
+msgid "Posts will be limited to this category"
+msgstr ""
+
+#: inc/blocks.php:137
+#: inc/blocks.php:146
+#: inc/blocks.php:155
+#: inc/blocks.php:170
+#: inc/blocks.php:179
+msgctxt "Admin"
+msgid "Refine Posts"
+msgstr ""
+
+#: inc/blocks.php:142
+msgctxt "Admin"
+msgid "From Multiple Categories"
+msgstr ""
+
+#: inc/blocks.php:143
+msgctxt "Admin"
+msgid "If you need posts from more categories. Enter cat slugs separated by commas. Example: beauty,world-news"
+msgstr ""
+
+#: inc/blocks.php:151
+msgctxt "Admin"
+msgid "Posts From Tags"
+msgstr ""
+
+#: inc/blocks.php:152
+msgctxt "Admin"
+msgid "A single or multiple tags. Enter tag slugs separated by commas. Example: food,sports"
+msgstr ""
+
+#: inc/blocks.php:161
+msgctxt "Admin"
+msgid "Post Format"
+msgstr ""
+
+#: inc/blocks.php:164
+msgctxt "Admin"
+msgid "All"
+msgstr ""
+
+#: inc/blocks.php:165
+msgctxt "Admin"
+msgid "Video"
+msgstr ""
+
+#: inc/blocks.php:166
+msgctxt "Admin"
+msgid "Gallery"
+msgstr ""
+
+#: inc/blocks.php:167
+msgctxt "Admin"
+msgid "Image"
+msgstr ""
+
+#: inc/blocks.php:175
+msgctxt "Admin"
+msgid "Advanced: Post Types"
+msgstr ""
+
+#: inc/blocks.php:176
+msgctxt "Admin"
+msgid "Use this feature if Custom Post Types are needed."
+msgstr ""
+
+#: inc/blocks.php:184
+#: inc/blocks.php:186
+#: inc/blocks.php:547
+#: inc/blocks.php:549
+msgctxt "Admin"
+msgid "Design"
+msgstr ""
+
+#: inc/blocks.php:194
+msgctxt "Admin"
+msgid "Load More (AJAX)"
+msgstr ""
+
+#: inc/blocks.php:195
+msgctxt "Admin"
+msgid "Page Numbers (AJAX)"
+msgstr ""
+
+#: inc/blocks.php:196
+msgctxt "Admin"
+msgid "Older / Newer (Only if one or last block)"
+msgstr ""
+
+#: inc/blocks.php:203
+msgctxt "Admin"
+msgid "Highlights Block"
+msgstr ""
+
+#: inc/blocks.php:205
+msgctxt "Admin"
+msgid "Run-down of news from a category."
+msgstr ""
+
+#: inc/blocks.php:208
+#: inc/blocks.php:223
+#: inc/blocks.php:324
+#: inc/blocks.php:481
+#: inc/blocks.php:523
+#: inc/blocks.php:536
+#: inc/blocks.php:562
+msgctxt "Admin"
+msgid "Home Blocks"
+msgstr ""
+
+#: inc/blocks.php:218
+msgctxt "Admin"
+msgid "News Grid Block"
+msgstr ""
+
+#: inc/blocks.php:220
+msgctxt "Admin"
+msgid "News in a compact grid."
+msgstr ""
+
+#: inc/blocks.php:233
+#: metaboxes/options/page.php:48
+msgctxt "Admin"
+msgid "Stylish (3 images)"
+msgstr ""
+
+#: inc/blocks.php:234
+#: metaboxes/options/page.php:49
+msgctxt "Admin"
+msgid "Classic Slider (3 Images)"
+msgstr ""
+
+#: inc/blocks.php:235
+#: metaboxes/options/page.php:50
+msgctxt "Admin"
+msgid "Beauty (Single Image)"
+msgstr ""
+
+#: inc/blocks.php:236
+#: metaboxes/options/page.php:51
+msgctxt "Admin"
+msgid "Fashion (Single Image)"
+msgstr ""
+
+#: inc/blocks.php:237
+#: metaboxes/options/page.php:52
+msgctxt "Admin"
+msgid "Trendy (2 Images)"
+msgstr ""
+
+#: inc/blocks.php:238
+#: metaboxes/options/page.php:53
+msgctxt "Admin"
+msgid "Large Full Width"
+msgstr ""
+
+#: inc/blocks.php:239
+#: metaboxes/options/page.php:56
+msgctxt "Admin"
+msgid "Carousel (3 Small Posts)"
+msgstr ""
+
+#: inc/blocks.php:240
+msgctxt "Admin"
+msgid "Bold Full Width"
+msgstr ""
+
+#: inc/blocks.php:244
+msgctxt "Admin"
+msgid "Grid 1: 1 Large + 4 small"
+msgstr ""
+
+#: inc/blocks.php:245
+msgctxt "Admin"
+msgid "Grid 2: 1 Large + 2 small"
+msgstr ""
+
+#: inc/blocks.php:246
+msgctxt "Admin"
+msgid "Grid 3: 1 Large + 2 medium"
+msgstr ""
+
+#: inc/blocks.php:247
+msgctxt "Admin"
+msgid "Grid 4: 2 Columns"
+msgstr ""
+
+#: inc/blocks.php:248
+msgctxt "Admin"
+msgid "Grid 5: 3 Columns"
+msgstr ""
+
+#: inc/blocks.php:249
+msgctxt "Admin"
+msgid "Grid 6: 4 Columns"
+msgstr ""
+
+#: inc/blocks.php:250
+msgctxt "Admin"
+msgid "Grid 7: 5 Columns"
+msgstr ""
+
+#: inc/blocks.php:262
+msgctxt "Admin"
+msgid "Slider Style"
+msgstr ""
+
+#: inc/blocks.php:269
+msgctxt "Admin"
+msgid "Featured Width"
+msgstr ""
+
+#: inc/blocks.php:273
+msgctxt "Admin"
+msgid "Container"
+msgstr ""
+
+#: inc/blocks.php:274
+msgctxt "Admin"
+msgid "Full Browser Width"
+msgstr ""
+
+#: inc/blocks.php:281
+msgctxt "Admin"
+msgid "Static Grid (No Slider)?"
+msgstr ""
+
+#: inc/blocks.php:282
+msgctxt "Admin"
+msgid "Disable slides, make grid static, and use a different look on mobile."
+msgstr ""
+
+#: inc/blocks.php:285
+#: inc/blocks.php:304
+#: inc/blocks.php:370
+#: inc/blocks.php:388
+#: inc/blocks.php:632
+#: inc/blocks.php:643
+#: inc/blocks.php:654
+#: inc/visual-composer.php:253
+#: inc/visual-composer.php:263
+#: lib/admin/option-renderer.php:223
+#: metaboxes/options/page.php:25
+#: metaboxes/options/post.php:41
+msgctxt "Admin"
+msgid "Yes"
+msgstr ""
+
+#: inc/blocks.php:292
+msgctxt "Admin"
+msgid "Grid Gap"
+msgstr ""
+
+#: inc/blocks.php:300
+msgctxt "Admin"
+msgid "Enable Parallax Effect?"
+msgstr ""
+
+#: inc/blocks.php:319
+msgctxt "Admin"
+msgid "Slider/Featured Block"
+msgstr ""
+
+#: inc/blocks.php:321
+msgctxt "Admin"
+msgid "Use featured slider."
+msgstr ""
+
+#: inc/blocks.php:335
+msgctxt "Admin"
+msgid "Default (Category Loop from Customizer)"
+msgstr ""
+
+#: inc/blocks.php:336
+msgctxt "Admin"
+msgid "Classic Large Posts"
+msgstr ""
+
+#: inc/blocks.php:337
+msgctxt "Admin"
+msgid "One Large Post + Grid"
+msgstr ""
+
+#: inc/blocks.php:338
+msgctxt "Admin"
+msgid "One Large Post + List"
+msgstr ""
+
+#: inc/blocks.php:339
+msgctxt "Admin"
+msgid "One Overlay Post + Grid"
+msgstr ""
+
+#: inc/blocks.php:340
+msgctxt "Admin"
+msgid "One Overlay Post + List"
+msgstr ""
+
+#: inc/blocks.php:342
+msgctxt "Admin"
+msgid "Mixed: Large Post + 2 Grid "
+msgstr ""
+
+#: inc/blocks.php:343
+msgctxt "Admin"
+msgid "Mixed: Large Post + 2 List "
+msgstr ""
+
+#: inc/blocks.php:345
+msgctxt "Admin"
+msgid "Mixed: Overlay Post + 2 Grid "
+msgstr ""
+
+#: inc/blocks.php:346
+msgctxt "Admin"
+msgid "Mixed: Overlay Post + 2 List "
+msgstr ""
+
+#: inc/blocks.php:348
+msgctxt "Admin"
+msgid "List Posts"
+msgstr ""
+
+#: inc/blocks.php:349
+msgctxt "Admin"
+msgid "Grid Posts"
+msgstr ""
+
+#: inc/blocks.php:350
+msgctxt "Admin"
+msgid "Grid Posts (3 Columns)"
+msgstr ""
+
+#: inc/blocks.php:359
+msgctxt "Admin"
+msgid "Listing Type"
+msgstr ""
+
+#: inc/blocks.php:367
+msgctxt "Admin"
+msgid "Show Excerpts?"
+msgstr ""
+
+#: inc/blocks.php:384
+msgctxt "Admin"
+msgid "Show Posts Footer?"
+msgstr ""
+
+#: inc/blocks.php:385
+msgctxt "Admin"
+msgid "Enable to show Social icons. Note: Only works for large post and grid post style 1."
+msgstr ""
+
+#: inc/blocks.php:399
+msgctxt "Admin"
+msgid "Grid Posts Style"
+msgstr ""
+
+#: inc/blocks.php:403
+#: metaboxes/options/page.php:13
+#: metaboxes/options/page.php:24
+#: metaboxes/options/post.php:13
+#: metaboxes/options/post.php:25
+#: metaboxes/options/post.php:40
+msgctxt "Admin"
+msgid "Default"
+msgstr ""
+
+#: inc/blocks.php:404
+msgctxt "Admin"
+msgid "Style 1"
+msgstr ""
+
+#: inc/blocks.php:405
+msgctxt "Admin"
+msgid "Style 2"
+msgstr ""
+
+#: inc/blocks.php:406
+msgctxt "Admin"
+msgid "Style 3 - Cards"
+msgstr ""
+
+#: inc/blocks.php:416
+msgctxt "Admin"
+msgid "Pagination"
+msgstr ""
+
+#: inc/blocks.php:426
+msgctxt "Admin"
+msgid "Pagination Type"
+msgstr ""
+
+#: inc/blocks.php:438
+msgctxt "Admin"
+msgid "Read More Button"
+msgstr ""
+
+#: inc/blocks.php:442
+#: inc/blocks.php:458
+msgctxt "Admin"
+msgid "Default/Global"
+msgstr ""
+
+#: inc/blocks.php:454
+msgctxt "Admin"
+msgid "Category Label Overlay"
+msgstr ""
+
+#: inc/blocks.php:475
+msgctxt "Admin"
+msgid "Posts (%s Layouts)"
+msgstr ""
+
+#: inc/blocks.php:476
+msgctxt "Admin"
+msgid "For blog/category style listings. Multiple listing styles."
+msgstr ""
+
+#: inc/blocks.php:502
+msgctxt "Admin"
+msgid "Excerpt Length"
+msgstr ""
+
+#: inc/blocks.php:503
+msgctxt "Admin"
+msgid "Leave empty for default."
+msgstr ""
+
+#: inc/blocks.php:532
+msgctxt "Admin"
+msgid "Advertisement Block"
+msgstr ""
+
+#: inc/blocks.php:533
+msgctxt "Admin"
+msgid "Advertisement code block."
+msgstr ""
+
+#: inc/blocks.php:541
+msgctxt "Admin"
+msgid "Ad Code"
+msgstr ""
+
+#: inc/blocks.php:542
+msgctxt "Admin"
+msgid "Enter your ad code here."
+msgstr ""
+
+#: inc/blocks.php:558
+msgctxt "Admin"
+msgid "Categories List Block"
+msgstr ""
+
+#: inc/blocks.php:559
+msgctxt "Admin"
+msgid "List of categories."
+msgstr ""
+
+#: inc/blocks.php:567
+msgctxt "Admin"
+msgid "Parent  Category"
+msgstr ""
+
+#: inc/blocks.php:568
+msgctxt "Admin"
+msgid "All sub-categories from this parent category will be listed."
+msgstr ""
+
+#: inc/blocks.php:575
+msgctxt "Admin"
+msgid "Specific Categories/Terms"
+msgstr ""
+
+#: inc/blocks.php:576
+msgctxt "Admin"
+msgid "By default all cats are display. For specific, enter cat slugs separated by commas. Example: beauty, world-news"
+msgstr ""
+
+#: inc/blocks.php:582
+msgctxt "Admin"
+msgid "Style"
+msgstr ""
+
+#: inc/blocks.php:585
+msgctxt "Admin"
+msgid "1: Image Box"
+msgstr ""
+
+#: inc/blocks.php:586
+msgctxt "Admin"
+msgid "2: Overlay Image Box"
+msgstr ""
+
+#: inc/blocks.php:587
+msgctxt "Admin"
+msgid "3: Text List (No Images)"
+msgstr ""
+
+#: inc/blocks.php:595
+msgctxt "Admin"
+msgid "Columns"
+msgstr ""
+
+#: inc/blocks.php:604
+msgctxt "Admin"
+msgid "Max Number of Categories"
+msgstr ""
+
+#: inc/blocks.php:612
+msgctxt "Admin"
+msgid "Image Ratio"
+msgstr ""
+
+#: inc/blocks.php:615
+msgctxt "Admin"
+msgid "4:3 Standard"
+msgstr ""
+
+#: inc/blocks.php:616
+msgctxt "Admin"
+msgid "16:9 Wide"
+msgstr ""
+
+#: inc/blocks.php:617
+msgctxt "Admin"
+msgid "3:2 Rectangle"
+msgstr ""
+
+#: inc/blocks.php:618
+msgctxt "Admin"
+msgid "1:1 Square"
+msgstr ""
+
+#: inc/blocks.php:619
+msgctxt "Admin"
+msgid "3:4 Tall"
+msgstr ""
+
+#: inc/blocks.php:620
+msgctxt "Admin"
+msgid "2:3 Taller"
+msgstr ""
+
+#: inc/blocks.php:629
+msgctxt "Admin"
+msgid "Image Border?"
+msgstr ""
+
+#: inc/blocks.php:640
+msgctxt "Admin"
+msgid "Round Image?"
+msgstr ""
+
+#: inc/blocks.php:651
+msgctxt "Admin"
+msgid "Show Post Count"
+msgstr ""
+
+#: inc/blocks.php:677
+msgctxt "Admin"
+msgid "Skip Categories/Terms"
+msgstr ""
+
+#: inc/blocks.php:678
+msgctxt "Admin"
+msgid "Enter cat ids separated by commas. Example: 20,30"
+msgstr ""
+
+#: inc/blocks.php:685
+msgctxt "Admin"
+msgid "Advanced: Taxonomy"
+msgstr ""
+
+#: inc/blocks.php:686
+msgctxt "Admin"
+msgid "category, post_tag or a custom taxonomy."
+msgstr ""
+
+#: inc/editor.php:74
+msgctxt "Admin"
+msgid "Modern Quote"
+msgstr ""
+
+#: inc/editor.php:81
+msgctxt "Admin"
+msgid "Separator: Dots"
+msgstr ""
+
+#: inc/editor.php:88
+msgctxt "Admin"
+msgid "Citation (for quote)"
+msgstr ""
+
+#: inc/editor.php:93
+msgctxt "Admin"
+msgid "More Styles"
+msgstr ""
+
+#: inc/social-share.php:28
+msgid "Share on Facebook"
+msgstr ""
+
+#: inc/social-share.php:34
+msgid "Share on Twitter"
+msgstr ""
+
+#: inc/social-share.php:40
+#: widgets/widget-social-follow.php:123
+msgid "Pinterest"
+msgstr ""
+
+#: inc/social-share.php:47
+msgid "LinkedIn"
+msgstr ""
+
+#: inc/social-share.php:53
+msgid "Tumblr"
+msgstr ""
+
+#: inc/social-share.php:59
+msgid "VKontakte"
+msgstr ""
+
+#: inc/social-share.php:65
+msgid "Email"
+msgstr ""
+
+#: inc/visual-composer.php:250
+msgctxt "Admin"
+msgid "Is Sidebar?"
+msgstr ""
+
+#: inc/visual-composer.php:260
+msgctxt "Admin"
+msgid "Sticky Sidebar?"
+msgstr ""
+
+#: inc/visual-composer.php:271
+msgctxt "Admin"
+msgid "Use fonts and style same as Single/Post?"
+msgstr ""
+
+#: inc/visual-composer.php:274
+msgctxt "Admin"
+msgid "Yes, Use Single/Post styles."
+msgstr ""
+
+#: lib/admin/option-renderer.php:223
+#: metaboxes/options/page.php:26
+#: metaboxes/options/post.php:42
+msgctxt "Admin"
+msgid "No"
+msgstr ""
+
+#: lib/admin/option-renderer.php:356
+#: metaboxes/terms/category-options.php:14
+msgctxt "Admin"
+msgid "Upload"
+msgstr ""
+
+#: lib/admin/option-renderer.php:406
+msgctxt "Admin"
+msgid "Repeat Horizontal and Vertical - Pattern"
+msgstr ""
+
+#: lib/admin/option-renderer.php:407
+msgctxt "Admin"
+msgid "Fully Cover Background - Photo"
+msgstr ""
+
+#: lib/admin/option-renderer.php:408
+msgctxt "Admin"
+msgid "Repeat Horizontal"
+msgstr ""
+
+#: lib/admin/option-renderer.php:409
+msgctxt "Admin"
+msgid "Repeat Vertical"
+msgstr ""
+
+#: lib/admin/option-renderer.php:410
+msgctxt "Admin"
+msgid "No Repeat"
+msgstr ""
+
+#: lib/admin/option-renderer.php:415
+#: lib/admin/option-renderer.php:511
+msgctxt "Admin"
+msgid "Remove"
+msgstr ""
+
+#: lib/admin/option-renderer.php:462
+msgctxt "Admin"
+msgid "Add More"
+msgstr ""
+
+#: lib/posts.php:546
+msgctxt "pagination"
+msgid "Next"
+msgstr ""
+
+#: lib/posts.php:547
+msgctxt "pagination"
+msgid "Previous"
+msgstr ""
+
+#: lib/posts.php:720
+#: widgets/widget-about.php:222
+msgid "Read More"
+msgstr ""
+
+#: metaboxes/options/page.php:8
+msgctxt "Admin"
+msgid "Layout Type"
+msgstr ""
+
+#: metaboxes/options/page.php:10
+#: metaboxes/options/post.php:10
+msgctxt "Admin"
+msgid "Default uses the site-wide general layout setting set in Appearance > Customize."
+msgstr ""
+
+#: metaboxes/options/page.php:14
+#: metaboxes/options/post.php:14
+msgctxt "Admin"
+msgid "Right Sidebar"
+msgstr ""
+
+#: metaboxes/options/page.php:15
+#: metaboxes/options/post.php:15
+msgctxt "Admin"
+msgid "Full Width"
+msgstr ""
+
+#: metaboxes/options/page.php:20
+msgctxt "Admin"
+msgid "Show Page Title?"
+msgstr ""
+
+#: metaboxes/options/page.php:32
+msgctxt "Admin"
+msgid "Featured Grid/Slider"
+msgstr ""
+
+#: metaboxes/options/page.php:34
+msgctxt "Admin"
+msgid "For home-page, can also be set from use Appearance > Customize > Homepage > Home Slider."
+msgstr ""
+
+#: metaboxes/options/page.php:44
+msgctxt "Admin"
+msgid "Featured Style"
+msgstr ""
+
+#: metaboxes/options/page.php:54
+msgctxt "Admin"
+msgid "Grid (1 Large + 2 small)"
+msgstr ""
+
+#: metaboxes/options/page.php:55
+msgctxt "Admin"
+msgid "Tall Grid (1 Large + 2 small)"
+msgstr ""
+
+#: metaboxes/options/page.php:62
+msgctxt "Admin"
+msgid "Slider Post Count"
+msgstr ""
+
+#: metaboxes/options/page.php:65
+msgctxt "Admin"
+msgid "Total number of posts for slider."
+msgstr ""
+
+#: metaboxes/options/page.php:70
+msgctxt "Admin"
+msgid "Slider Posts Tag"
+msgstr ""
+
+#: metaboxes/options/page.php:72
+msgctxt "Admin"
+msgid "Posts with this tag will be shown in the slider. Leaving it empty will show latest posts."
+msgstr ""
+
+#: metaboxes/options/page.php:79
+msgctxt "Admin"
+msgid "Slider Post IDs"
+msgstr ""
+
+#: metaboxes/options/page.php:81
+msgctxt "Admin"
+msgid "Advance Usage: Enter post ids separated by comma you wish to show in the slider, in order you wish to show them in. Example: 11, 105, 2"
+msgstr ""
+
+#: metaboxes/options/post.php:8
+msgctxt "Admin"
+msgid "Layout Style"
+msgstr ""
+
+#: metaboxes/options/post.php:20
+msgctxt "Admin"
+msgid "Post Style"
+msgstr ""
+
+#: metaboxes/options/post.php:22
+msgctxt "Admin"
+msgid "Default uses the global settings set in Appearance > Customize"
+msgstr ""
+
+#: metaboxes/options/post.php:26
+msgctxt "Admin"
+msgid "Creative - Large Style"
+msgstr ""
+
+#: metaboxes/options/post.php:27
+msgctxt "Admin"
+msgid "Creative - Overlay Style "
+msgstr ""
+
+#: metaboxes/options/post.php:28
+msgctxt "Admin"
+msgid "Classic"
+msgstr ""
+
+#: metaboxes/options/post.php:29
+msgctxt "Admin"
+msgid "Magazine/News Style"
+msgstr ""
+
+#: metaboxes/options/post.php:35
+msgctxt "Admin"
+msgid "Spacious / Narrow Style?"
+msgstr ""
+
+#: metaboxes/options/post.php:37
+msgctxt "Admin"
+msgid "Enable to add extra left/right spacing to text to create a dynamic spacious feel. Especially great when used with Full Width."
+msgstr ""
+
+#: metaboxes/options/post.php:48
+msgctxt "Admin"
+msgid "Sub Title"
+msgstr ""
+
+#: metaboxes/options/post.php:52
+msgctxt "Admin"
+msgid "Optional Sub-title/text thats displayed below main post title."
+msgstr ""
+
+#: metaboxes/options/post.php:56
+msgctxt "Admin"
+msgid "Primary Category"
+msgstr ""
+
+#: metaboxes/options/post.php:60
+msgctxt "Admin"
+msgid "-- Auto Detect--"
+msgstr ""
+
+#: metaboxes/options/post.php:65
+msgctxt "Admin"
+msgid "When you have multiple categories for a post, auto detection chooses one in alphabetical order. This setting is used for selecting the correct category in post meta."
+msgstr ""
+
+#: metaboxes/options/post.php:69
+msgctxt "Admin"
+msgid "Disable Featured?"
+msgstr ""
+
+#: metaboxes/options/post.php:70
+msgctxt "Admin"
+msgid "Do not show featured Image, Video, or Gallery at the top for this post, on post page."
+msgstr ""
+
+#: metaboxes/options/post.php:77
+msgctxt "Admin"
+msgid "Featured Video/Audio Link"
+msgstr ""
+
+#: metaboxes/options/post.php:82
+msgctxt "Admin"
+msgid "When using Video or Audio post format, enter a link of the video or audio from a service like YouTube, Vimeo, SoundCloud. "
+msgstr ""
+
+#: metaboxes/terms/category-options.php:7
+msgctxt "Admin"
+msgid "Category Image"
+msgstr ""
+
+#: metaboxes/terms/category-options.php:9
+msgctxt "Admin"
+msgid "This image may be used on category archives and also when needed in a category list block."
+msgstr ""
+
+#: metaboxes/terms/category-options.php:13
+msgctxt "Admin"
+msgid "Upload This Picture"
+msgstr ""
+
+#: metaboxes/terms/category-options.php:15
+msgctxt "Admin"
+msgid "Use as Category Image"
+msgstr ""
+
+#: widgets/widget-about.php:16
+msgctxt "Admin"
+msgid "Cheerup - About Widget"
+msgstr ""
+
+#: widgets/widget-about.php:17
+msgctxt "Admin"
+msgid "\"About\" widget suitable for sidebar."
+msgstr ""
+
+#: widgets/widget-about.php:48
+msgid "About Me"
+msgstr ""
+
+#: widgets/widget-about.php:162
+#: widgets/widget-social.php:120
+msgctxt "Admin"
+msgid "Facebook"
+msgstr ""
+
+#: widgets/widget-about.php:163
+#: widgets/widget-social.php:121
+msgctxt "Admin"
+msgid "Twitter"
+msgstr ""
+
+#: widgets/widget-about.php:164
+#: widgets/widget-social.php:122
+msgctxt "Admin"
+msgid "Google Plus"
+msgstr ""
+
+#: widgets/widget-about.php:165
+#: widgets/widget-social.php:123
+msgctxt "Admin"
+msgid "Instagram"
+msgstr ""
+
+#: widgets/widget-about.php:166
+#: widgets/widget-social.php:124
+msgctxt "Admin"
+msgid "Pinterest"
+msgstr ""
+
+#: widgets/widget-about.php:167
+#: widgets/widget-social.php:125
+msgctxt "Admin"
+msgid "Vimeo"
+msgstr ""
+
+#: widgets/widget-about.php:168
+#: widgets/widget-social.php:126
+msgctxt "Admin"
+msgid "Tumblr"
+msgstr ""
+
+#: widgets/widget-about.php:169
+#: widgets/widget-social.php:127
+msgctxt "Admin"
+msgid "RSS"
+msgstr ""
+
+#: widgets/widget-about.php:170
+#: widgets/widget-social.php:128
+msgctxt "Admin"
+msgid "BlogLovin"
+msgstr ""
+
+#: widgets/widget-about.php:171
+#: widgets/widget-social.php:129
+msgctxt "Admin"
+msgid "Youtube"
+msgstr ""
+
+#: widgets/widget-about.php:172
+#: widgets/widget-social.php:130
+msgctxt "Admin"
+msgid "Dribbble"
+msgstr ""
+
+#: widgets/widget-about.php:173
+#: widgets/widget-social.php:131
+msgctxt "Admin"
+msgid "LinkedIn"
+msgstr ""
+
+#: widgets/widget-about.php:174
+#: widgets/widget-social.php:132
+msgctxt "Admin"
+msgid "Flickr"
+msgstr ""
+
+#: widgets/widget-about.php:175
+#: widgets/widget-social.php:133
+msgctxt "Admin"
+msgid "SoundCloud"
+msgstr ""
+
+#: widgets/widget-about.php:176
+#: widgets/widget-social.php:134
+msgctxt "Admin"
+msgid "Last.fm"
+msgstr ""
+
+#: widgets/widget-about.php:177
+#: widgets/widget-social.php:135
+msgctxt "Admin"
+msgid "VKontakte"
+msgstr ""
+
+#: widgets/widget-about.php:178
+#: widgets/widget-social.php:136
+msgctxt "Admin"
+msgid "Steam"
+msgstr ""
+
+#: widgets/widget-about.php:186
+#: widgets/widget-posts.php:270
+#: widgets/widget-slider.php:154
+#: widgets/widget-social.php:142
+#: widgets/widget-subscribe.php:112
+#: widgets/widget-twitter.php:260
+msgctxt "Admin"
+msgid "Title:"
+msgstr ""
+
+#: widgets/widget-about.php:193
+msgctxt "Admin"
+msgid "About:"
+msgstr ""
+
+#: widgets/widget-about.php:199
+msgctxt "Admin"
+msgid "Image URL: (optional)"
+msgstr ""
+
+#: widgets/widget-about.php:202
+msgctxt "Admin"
+msgid "You can add an image above title. Recommended size: 370px."
+msgstr ""
+
+#: widgets/widget-about.php:209
+msgctxt "Admin"
+msgid "Rounded / Circular Image?"
+msgstr ""
+
+#: widgets/widget-about.php:213
+msgctxt "Admin"
+msgid "Read More Link: (optional)"
+msgstr ""
+
+#: widgets/widget-about.php:219
+msgctxt "Admin"
+msgid "Read More Text: (optional)"
+msgstr ""
+
+#: widgets/widget-about.php:226
+msgctxt "Admin"
+msgid "Social Icons: (optional)"
+msgstr ""
+
+#: widgets/widget-about.php:239
+#: widgets/widget-cta.php:197
+#: widgets/widget-social.php:161
+msgctxt "Admin"
+msgid "Note:"
+msgstr ""
+
+#: widgets/widget-about.php:240
+#: widgets/widget-social.php:162
+msgctxt "Admin"
+msgid "Configure URLs from Customize > General Settings > Social Media Links."
+msgstr ""
+
+#: widgets/widget-about.php:245
+msgctxt "Admin"
+msgid "Text Below (optional):"
+msgstr ""
+
+#: widgets/widget-ads.php:16
+msgctxt "Admin"
+msgid "Cheerup - Advertisement"
+msgstr ""
+
+#: widgets/widget-ads.php:17
+msgctxt "Admin"
+msgid "Add advertisement code to your sidebar."
+msgstr ""
+
+#: widgets/widget-ads.php:88
+msgctxt "Admin"
+msgid "Ad Code:"
+msgstr ""
+
+#: widgets/widget-ads.php:94
+#: widgets/widget-cta.php:150
+msgctxt "Admin"
+msgid "Title: (Optional)"
+msgstr ""
+
+#: widgets/widget-cta.php:16
+msgctxt "Admin"
+msgid "Cheerup - Call To Action Boxes"
+msgstr ""
+
+#: widgets/widget-cta.php:17
+msgctxt "Admin"
+msgid "Add an image with button overlay to promote content."
+msgstr ""
+
+#: widgets/widget-cta.php:156
+msgctxt "Admin"
+msgid "Custom Height: (Optional)"
+msgstr ""
+
+#: widgets/widget-cta.php:169
+msgctxt "Admin"
+msgid "CTA Box"
+msgstr ""
+
+#: widgets/widget-cta.php:171
+msgctxt "Admin"
+msgid "Heading: (Required)"
+msgstr ""
+
+#: widgets/widget-cta.php:178
+msgctxt "Admin"
+msgid "Image URL:"
+msgstr ""
+
+#: widgets/widget-cta.php:185
+msgctxt "Admin"
+msgid "Link To:"
+msgstr ""
+
+#: widgets/widget-cta.php:198
+msgctxt "Admin"
+msgid "Save to add one more CTA box. Leaving the Heading field empty for any CTA box will remove it."
+msgstr ""
+
+#: widgets/widget-posts.php:16
+msgctxt "Admin"
+msgid "Cheerup - Posts List"
+msgstr ""
+
+#: widgets/widget-posts.php:17
+msgctxt "Admin"
+msgid "Popular Posts/Latest Posts widget for sidebar."
+msgstr ""
+
+#: widgets/widget-posts.php:276
+#: widgets/widget-slider.php:160
+msgctxt "Admin"
+msgid "Sorting:"
+msgstr ""
+
+#: widgets/widget-posts.php:279
+#: widgets/widget-slider.php:163
+msgctxt "Admin"
+msgid "Latest Posts"
+msgstr ""
+
+#: widgets/widget-posts.php:280
+#: widgets/widget-slider.php:164
+msgctxt "Admin"
+msgid "Most Commented"
+msgstr ""
+
+#: widgets/widget-posts.php:284
+#: widgets/widget-slider.php:168
+msgctxt "Admin"
+msgid "By Views (WP-PostViews Plugin)"
+msgstr ""
+
+#: widgets/widget-posts.php:291
+#: widgets/widget-slider.php:175
+msgctxt "Admin"
+msgid "Number of posts to show:"
+msgstr ""
+
+#: widgets/widget-posts.php:297
+msgctxt "Admin"
+msgid "Style:"
+msgstr ""
+
+#: widgets/widget-posts.php:300
+msgctxt "Admin"
+msgid "Default - Meta Above"
+msgstr ""
+
+#: widgets/widget-posts.php:301
+msgctxt "Admin"
+msgid "Default - Meta Below"
+msgstr ""
+
+#: widgets/widget-posts.php:302
+msgctxt "Admin"
+msgid "Alternate - Larger Image & Meta"
+msgstr ""
+
+#: widgets/widget-posts.php:303
+msgctxt "Admin"
+msgid "Full Width Image & Large Title"
+msgstr ""
+
+#: widgets/widget-posts.php:310
+#: widgets/widget-slider.php:181
+msgctxt "Admin"
+msgid "From this Tag (Optional):"
+msgstr ""
+
+#: widgets/widget-posts.php:322
+msgctxt "Admin"
+msgid "Show Image"
+msgstr ""
+
+#: widgets/widget-posts.php:329
+msgctxt "Admin"
+msgid "Show Excerpt"
+msgstr ""
+
+#: widgets/widget-posts.php:336
+msgctxt "Admin"
+msgid "Show Category"
+msgstr ""
+
+#: widgets/widget-posts.php:344
+msgctxt "Admin"
+msgid "Show Date"
+msgstr ""
+
+#: widgets/widget-posts.php:351
+msgctxt "Admin"
+msgid "Limit Title to One Line"
+msgstr ""
+
+#: widgets/widget-posts.php:358
+msgctxt "Admin"
+msgid "Show Counters (for Large Style)"
+msgstr ""
+
+#: widgets/widget-slider.php:16
+msgctxt "Admin"
+msgid "Cheerup - Posts Slider"
+msgstr ""
+
+#: widgets/widget-slider.php:17
+msgctxt "Admin"
+msgid "Show a posts slider."
+msgstr ""
+
+#: widgets/widget-slider.php:188
+msgctxt "Admin"
+msgid "Limit to Category (Optional):"
+msgstr ""
+
+#: widgets/widget-slider.php:190
+msgctxt "Admin"
+msgid "-- Not Limited --"
+msgstr ""
+
+#: widgets/widget-social-follow.php:15
+msgctxt "Admin"
+msgid "CheerUp - Social Follow & Counters"
+msgstr ""
+
+#: widgets/widget-social-follow.php:16
+msgctxt "Admin"
+msgid "Show social follower buttons."
+msgstr ""
+
+#: widgets/widget-social-follow.php:107
+msgid "Facebook"
+msgstr ""
+
+#: widgets/widget-social-follow.php:115
+msgid "Twitter"
+msgstr ""
+
+#: widgets/widget-social-follow.php:131
+msgid "Instagram"
+msgstr ""
+
+#: widgets/widget-social-follow.php:139
+msgid "YouTube"
+msgstr ""
+
+#: widgets/widget-social-follow.php:147
+msgid "Vimeo"
+msgstr ""
+
+#: widgets/widget-social-follow.php:221
+msgid "Title:"
+msgstr ""
+
+#: widgets/widget-social-follow.php:227
+msgid "Social Icons:"
+msgstr ""
+
+#: widgets/widget-social-follow.php:229
+msgid "Drag and drop to re-order."
+msgstr ""
+
+#: widgets/widget-social-follow.php:249
+msgid "Configure from Customize > Social Follow."
+msgstr ""
+
+#: widgets/widget-social.php:15
+msgctxt "Admin"
+msgid "CheerUp - Social Icons"
+msgstr ""
+
+#: widgets/widget-social.php:16
+msgctxt "Admin"
+msgid "Social icons widget."
+msgstr ""
+
+#: widgets/widget-social.php:148
+msgctxt "Admin"
+msgid "Social Icons:"
+msgstr ""
+
+#: widgets/widget-subscribe.php:16
+msgctxt "Admin"
+msgid "Cheerup - Subscribe (MailChimp)"
+msgstr ""
+
+#: widgets/widget-subscribe.php:17
+msgctxt "Admin"
+msgid "Add a subscribe widget."
+msgstr ""
+
+#: widgets/widget-subscribe.php:50
+msgid "Your email address.."
+msgstr ""
+
+#: widgets/widget-subscribe.php:99
+msgid "Enter your email address below to subscribe to my newsletter"
+msgstr ""
+
+#: widgets/widget-subscribe.php:100
+msgid "Subscribe"
+msgstr ""
+
+#: widgets/widget-subscribe.php:118
+msgctxt "Admin"
+msgid "Message/Label:"
+msgstr ""
+
+#: widgets/widget-subscribe.php:124
+msgctxt "Admin"
+msgid "MailChimp Form Submit URL:"
+msgstr ""
+
+#: widgets/widget-subscribe.php:131
+msgctxt "Admin"
+msgid "Button Label:"
+msgstr ""
+
+#: widgets/widget-twitter.php:17
+msgctxt "Admin"
+msgid "Cheerup - Twitter"
+msgstr ""
+
+#: widgets/widget-twitter.php:88
+msgid "Reply"
+msgstr ""
+
+#: widgets/widget-twitter.php:91
+msgid "Retweet"
+msgstr ""
+
+#: widgets/widget-twitter.php:94
+msgid "Like"
+msgstr ""
+
+#: widgets/widget-twitter.php:105
+msgid "Follow on twitter"
+msgstr ""
+
+#: widgets/widget-twitter.php:257
+msgctxt "Admin"
+msgid "Create your Twitter App"
+msgstr ""
+
+#: widgets/widget-twitter.php:266
+msgctxt "Admin"
+msgid "Username:"
+msgstr ""
+
+#: widgets/widget-twitter.php:272
+msgctxt "Admin"
+msgid "Consumer Key"
+msgstr ""
+
+#: widgets/widget-twitter.php:278
+msgctxt "Admin"
+msgid "Consumer Secret"
+msgstr ""
+
+#: widgets/widget-twitter.php:284
+msgctxt "Admin"
+msgid "Access Token"
+msgstr ""
+
+#: widgets/widget-twitter.php:290
+msgctxt "Admin"
+msgid "Access Token Secret"
+msgstr ""
+
+#: widgets/widget-twitter.php:296
+msgctxt "Admin"
+msgid "Number of Tweets:"
+msgstr ""

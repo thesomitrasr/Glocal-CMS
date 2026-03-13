@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: 
+Disallow: /cgi-bin/
+Disallow: /admin
+
+Sitemap: https://glocalopportunities.com/sitemap.xml

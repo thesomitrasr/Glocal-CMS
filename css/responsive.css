@@ -1,0 +1,172 @@
+@media only screen and (max-width: 479px) {
+    .team_slider_items_img img{width:100%;}
+    .glocal_Ambassadors_item{padding-bottom: 10px;  margin-bottom: 30px;}
+    .glocal_Ambassadors_sec{padding-bottom: 10px;}
+    .glocal_Ambassadors_box{width:100%;}
+.team_confrance_videos_video .view_video{width: 100%;}
+  .ur_top_ranked_box_item img{width: 100%;}
+  .top_header_item .top_head_text{display:none;}
+  .top_header_item{justify-content: center;}
+  .top_header_item li a{font-size: 20px;}
+  #cssmenu .button{float: right; margin-top: 10px; background-color: #d81a5e; width: 40px; text-align: center; height: 40px; line-height: 40px;  border-radius: 50px;}
+  .color_order2{order:2;}
+  .header_right_video {height: 312px;}
+  .your_trusted_immigration_btn {margin-top: 26px;}
+  .your_trusted_immigration_left {margin-top: 21px; margin-bottom: 21px;}
+  .hero-title{font-size: 20px;}
+  .Successful_counter_item .icon {margin-bottom: 0px;}
+  .Successful_counter_sec .count-text{font-size: 28px;}
+  .Successful_counter_item span:last-child{font-size: 20px;}
+  .Successful_counter_item{margin-bottom: 30px;}
+  .carousel-control-next, .carousel-control-prev{display:none;}
+  .blogs_home_right_list li .blogs_left_img{display: block;   width: 100%;}
+  .featured_im_sec .owl-dots, .featured_im_sec .owl-nav{display:none!important;}
+  .featured_im_sec .featured_im_item_img img{width:100%!important;}
+  .faq_left_img_text{padding: 60px 20px; margin: 0px 30px; background-color: #315a68db; border-radius: 20px;}
+  .faq_left_img_text h3{font-size:25px;}
+  .faq_left_img{height:360px;}
+  .faq_right_text {margin-top: 19px;}
+  .home_call_to_action_left_box{padding: 25px 0px;}
+  .home_call_to_action_left_text h2{font-size: 22px;}
+  .home_call_to_action_left_text p{font-size: 14px;}
+  .home_right_form_sec .form-control, .home_right_form_sec .form-select{font-size:14px;}
+  .logo_footer img{width: 180px;}
+  .seo_pages_links ul li{margin-left: 0px;}
+  .main-footer .footer-bottom{padding: 11px 0px;}
+  .copyright {font-size: 14px;}
+  .our_long_standing_right img{width:100%;}
+  .ceo_opportunities_Sec:before{width: 100%;}
+  .founder_paran_arora_img img {width: 100%;}
+  .ceo_img_right_sec::after{height: 300px;  width: 300px; top: -33px; background-size: cover;}
+  .ceo_opportunities_Sec:before{clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); -webkit-clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);}
+  .defautl_header_banner {height: 250px;}
+  .defautl_header_banner_text .hero-title {font-size: 25px;}
+  .about_section_1 .about-content {padding-left: 0px;}
+  p{font-size: 14px;}
+  .sec-title{margin-bottom: 17px;}
+  .the_future_brighter_right_box h3 {font-size: 15px;}
+  .the_future_brigh_icon svg{width: 54px;}
+  .we_are_obsessed_box h4 {font-size: 17px;}
+  .to_make_request_for_textbox h3{font-size: 22px;}
+  .team_slider_items_text::after{display:none;}
+  .founder_paran_arora_img{margin-left: 14px;}
+  .about-shape{right: 0px;}
+  .table-responsive tr td, .table-responsive tr th{white-space: nowrap; font-size: 14px;}
+  .default_main_heading{font-size: 20px;}
+  .defautl_header_banner_box{width: 100%;}
+  .pr_visa_details_img_box .col-xl-6{flex: 0 0 auto; width: 50%;}
+  header .button{display:block;}
+  .educaton_study_box .hero-title{font-size: 20px;}
+  .contact_form_box{padding: 26px;  width: 100%;}
+  .contact_info_box {margin-top: 30px;}
+  .contact_form_box .form-control, .contact_form_box .form-select{font-size: 14px;}
+  .education_details_box img {width: 100%;}
+  .list_flex li {flex: 100%;max-width: 100%;}
+  .educaton_study_box>.row>.col-6{width: 100%;}
+  .navigation_nav.open .has-sub ul .has-sub .submenu-button:after{background: #ffffff!important;}
+  .navigation_nav.open .has-sub ul .has-sub .submenu-button:before{background: #ffffff!important;}
+  #cssmenu > ul>li {padding-right: 0px;}
+  .services_mobile_slider_sec{display:block;}
+  .services_overview_desktop{display:none;}
+  .services_overview_img_box{height:auto;}
+  .text_bg_op{font-size:30px;right: 0;left: 0px; top: -29px; text-align: center;}
+  .flipper_back_box ul li{white-space: nowrap;}
+  .flipper_back_box ul li{font-size: 13px;}
+  .why_choose_us_img_left p>span {display: inline-block;}
+  .why_choose_us_counter_gray_bo span{width: 50px;}
+  .why_choose_us_img_left p{font-size: 14px;}
+  .why_choose_us_counter_numer h6{font-size: 25px; margin-bottom: 1px;}
+  .why_choose_us_counter_numer{width: 76px;}
+  .why_choose_us_sec .text_bg_op{font-size: 30px;top: -57px; left: 7px;}
+  .why_choose_us_img_left_img{display: -ms-flexbox; display: flex;  -ms-flex-wrap: wrap; flex-wrap: wrap;}
+  .why_choose_us_img1 {flex: 50%; max-width: 50%; padding-right: 10px;  padding-left: 10px;}
+  .why_choose_us_img_right_img{display: -ms-flexbox; display: flex;  -ms-flex-wrap: wrap; flex-wrap: wrap;}
+  .why_choose_us_img3{flex: 50%; max-width: 50%; padding-right: 10px;  padding-left: 10px;}
+  .Testimonials_Feedback_home .after_bg:after{width: 100%;}
+  .Testimonials_Feedback_head .hero_title{font-size: 26px;}
+  .hero-title.home_title::after{width: 35px; height: 35px; top: -5px; left: -21px;}
+  .our_top_ranked_sec .text_bg_op{text-align: center;}
+  .accordion-questions{padding-right: 0px;}
+  .accordion-questions::after{display:none;}
+  .accordion-questions h4{font-size: 18px;}
+  .main-footer .padding_left {padding-left: 15px;}
+  .ur_top_ranked_box_list{width: 100%;}
+  .featured_im_sec .text_bg_op {left: auto; right: auto; width: 100%;}
+  .blogs_home_right_list .owl-carousel{margin-left: 0px;}
+  .blogs_home_right_list .owl-theme .owl-nav [class*=owl-]{display:none;}
+  .blogs_right_infor{width: 100%;}
+  .team_confrance_videos_video .video_play_box{top: 6px;}
+  .team_confrance_videos_video .video_play_box h3{font-size: 24px;}
+  .padding_top_90 {padding-top: 46px;}
+  .why_choose_us_sec .margin_center .hero-title {margin-left: auto;}
+  .header-top-social{display:none;}
+  .top_header::before{display:none;}
+  .banner_slider_content_box h1 {font-size: 20px;}
+  .banner_slider_content_box h6{font-size: 22px; margin-top: 10px;}
+  .slider_text_left_desktop{display:none;}
+  
+  .visa_circle_box_right .visa{right: 11px;}
+  .slider_text_left_mobile {text-align: center; margin-top: 22px;}
+  .slider_text_left_mobile h1{font-size: 25px; color: #fff;}
+  .slider_text_left_mobile h6{color: #fff; font-size: 16px; font-weight: 400; }
+  .slider_text_left_mobile_btn {margin-top: 20px;}
+  .visa_circle_box_right .visa{width: 65px; height: 65px; font-size: 17px;}
+  .visa_circle_box_right .job {width: 55px; height: 55px; right: 13px; font-size: 11px; bottom: 162px;}
+  .visa_circle_box_right .study {width: 55px; height: 55px; right: 69px; font-size: 11px;  bottom: 150px;}
+  .visa_circle_box_right .migrate {width: 55px; height: 55px; right: 91px; font-size: 11px; bottom: 91px;}
+  .visa_circle_box_right .tourist {width: 55px; height: 55px; right: 73px; font-size: 11px; bottom: 30px;}
+  .visa_circle_box_right .language {width: 55px; height: 55px; right: 10px; font-size: 10px; bottom: 22px;}
+  .click-btn{padding: 3px 6px; font-size: 14px; width: 176px;}
+  .banner_slider_img_sec {height: 425px;}
+  .slider_text_left_mobile{display:block;}
+  .text_left_mobile_m {width: 100%; display: flex; flex-direction: column; justify-content: center; height: 100%;}
+  
+  .slider_text_left_mobile p {font-size: 15px; color: #fff; line-height: 23px;}
+  .carousel_control_prev{width: 40px; height: 40px; line-height: 40px; left: 13px; z-index: 999;}
+  .carousel_control_next{width: 40px; height: 40px; line-height: 40px; right: 13px; z-index: 999;}
+  #cssmenu .logo img {width: 145px;}
+  .services_mobile_slider_sec .splide__slide img{height: auto;}
+  .services_overview_img_box:hover img{height: auto;}
+  .why_choose_us_sec{display:none;}
+  .why_choose_us_mobile{display:block;}
+  .why_choose_us_mobile .number_runing_bo{width: 45px; height: 45px;}
+  .why_choose_us_head {margin-bottom: 40px;}
+  .Testimonials_Feedback_desktop{display:none;}
+  .testimonial_mobile_sec{display:block; margin-top: 40px;  margin-bottom: 60px;}
+  .testimonial_mobile_sec .text_bg_op{margin-bottom: 0px;top: -19px; position: relative;}
+  .testimonial_mobile_sec .quote_left_tes{top: -59px;}
+  #splide_2{margin-top: 23px;}
+  .website_blogs_sec .heading {margin-bottom: 26px;}
+  .website_blogs_sec{padding-top: 0; padding-bottom: 0px;}
+  .website_blogs_sec .owl-dots{display:none;}
+  .scroll-to-top{bottom: 51px;}
+  .infomation_on_footer_mobile{display:block;}
+  .our_presence_head{display:none;}
+  .our_presence_text .list-unstyled::before{display:none;}
+  .our_presence_box{padding: 10px 5px;}
+  .our_presence_text .list-unstyled::after{display:none;}
+  .our_presence_text li{font-size: 12px; margin-bottom: 4px;}
+ .our_presence_text li span:first-child{font-size: 14px;}
+ .accordion-image {min-height: auto;}
+ .desktop_home_accordion{display:none;}
+ .mobile_home_accordion{display:block;}
+ .footer_menu_desktop{display:none;}
+ .footer_menu_mobile{display:block;}
+ .main-footer{padding: 30px 0px 62px;}
+ .team_slider_items_img img{width: 100%;}
+ .rohit_about_information::after{display:none;}
+ .rohit_about_information_text{padding-top: 22px;}
+ .rohit_about_information .col-xl-7{order:2;}
+  
+}
+@media screen and (min-width: 768px) and (max-width:1120px){
+    .about_us_sec1_left_img {width: 60%;}
+    .about_section_1 .about-content {padding-left: 0px;}
+    .ceo_opportunities_Sec:before{width: 100%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);}
+    .ceo_img_right_sec::after{display:none; }
+    .sticky-header .container{max-width: 96%;}
+    .our_long_standing_right img {width: 100%;}
+    .team_slider_items_img img{width: 100%;}
+    .glocal_Ambassadors_box{width: 100%;}
+}
+

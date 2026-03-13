@@ -1,0 +1,18 @@
+[08-Aug-2025 00:38:57 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[08-Aug-2025 00:38:57 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[11-Sep-2025 00:42:22 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[11-Sep-2025 00:42:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[16-Oct-2025 00:52:07 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[16-Oct-2025 00:52:07 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[18-Nov-2025 00:40:16 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[18-Nov-2025 00:40:16 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[10-Dec-2025 00:38:54 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[10-Dec-2025 00:38:54 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[19-Dec-2025 00:48:19 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[19-Dec-2025 00:48:19 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131
+[19-Dec-2025 00:48:21 UTC] MonsterInsights: Running migration 1.0.0-cache-table: Create custom cache table for improved performance
+[19-Dec-2025 00:48:21 UTC] MonsterInsights: Migration 1.0.0-cache-table completed successfully in 0.06 seconds
+[19-Dec-2025 00:48:21 UTC] MonsterInsights: Running migration 1.0.1-remove-per-user-cache: Remove per-user cache metadata (switched to site-wide cache)
+[19-Dec-2025 00:48:21 UTC] MonsterInsights: Migration 1.0.1-remove-per-user-cache completed successfully in 0.01 seconds
+[07-Jan-2026 00:38:14 UTC] PHP Warning:  Undefined array key "plugins" in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 130
+[07-Jan-2026 00:38:14 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/sy34u8s32rxr/public_html/blogs/wp-content/plugins/js_composer/include/autoload/vc-pages/welcome-screen.php on line 131

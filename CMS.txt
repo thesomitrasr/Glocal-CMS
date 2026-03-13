@@ -1,0 +1,393 @@
+# CMS Documentation & Architecture Overview
+
+**(Fully Custom PHP Architecture – No WordPress)**
+
+---
+
+## 1. Overall System Architecture
+
+---
+
+### Architecture Type
+
+**Custom PHP Website + Custom CMS + Multi-Database Strategy**
+
+The platform operates as a **fully custom PHP system**, with no WordPress dependency.
+Content, leads, and subscribers are handled independently for security, performance, and scalability.
+
+**Core Components**
+
+* Public Website (Custom PHP)
+* Admin CMS Panel
+* Content Database
+* Leads Database
+* Subscribers Database
+
+---
+
+## 2. PHP Application Structure & Routing
+
+---
+
+### Folder Structure (Recommended)
+
+```
+/public (Root Directory)
+  ├── index.php
+  ├── about-us.php
+  ├── blogs.php
+  ├── news.php
+  ├── contact-us.php
+  ├── faqs.php
+  ├── privacy-policy.php
+  ├── thank-you.php
+  ├── [See "Current Public Pages" below for full list]
+
+/include
+  ├── header.php
+  ├── footer.php
+  ├── css.php
+  ├── js.php
+  ├── auth.php
+
+/admin
+  ├── login.php
+  ├── dashboard.php
+  ├── pages/
+  ├── posts/
+  ├── users/
+  ├── leads/
+  ├── subscribers/
+
+/submit-form
+  ├── lead-submit.php
+  ├── subscriber-submit.php
+
+/config
+  ├── database-content.php
+  ├── database-leads.php
+  ├── database-subscribers.php
+  ├── app.php
+
+/storage
+  ├── uploads/
+```
+
+### Current Public Pages
+The following PHP files exist in the root directory and serve as public pages:
+- `about-us.php`
+- `ausbildung-consultant-in-delhi.php`
+- `australia-education-consultants-in-delhi.php`
+- `australia-immigration-consultants-in-delhi.php`
+- `australia-pr-consultant-in-delhi.php`
+- `best-tu9-university-consultants.php`
+- `blog-single.php`
+- `blogs.php`
+- `canada-immigration-consultants-in-delhi.php`
+- `contact-us.php`
+- `faqs.php`
+- `free-education-in-europe-for-indian-students.php`
+- `french-language-course.php`
+- `germany-education-consultants-in-delhi.php`
+- `index.php`
+- `learn-german-language.php`
+- `learn-japanese-language.php`
+- `payment-success.php`
+- `pr-consultant-for-canada-in-delhi.php`
+- `pr-visa-consultants-in-delhi.php`
+- `privacy-policy.php`
+- `public-universities-in-germany-for-indian-students.php`
+- `scholarship-to-study-in-japan-for-indian-students.php`
+- `study-in-germany-consultant-in-delhi.php`
+- `study-in-japan-consultancy-in-india.php`
+- `thank-you.php`
+- `tourist-visa.php`
+- `webflow-progressive-form.php`
+
+---
+
+### Routing Logic (.htaccess)
+
+* Clean URLs without `.php`
+* HTTPS enforced
+* Trailing slash handling
+* `/submit-form/*` executes backend scripts directly
+
+Examples:
+
+```
+/about-us
+/blogs
+/news/latest
+```
+
+---
+
+## 3. Page Composition & Templating
+
+---
+
+Each page uses reusable PHP includes:
+
+```php
+include 'include/header.php';
+include 'include/css.php';
+include 'include/footer.php';
+include 'include/js.php';
+```
+
+This ensures:
+
+* Layout consistency
+* No theme or CMS lock-in
+* Faster rendering
+
+---
+
+## 4. Database Architecture (Separated by Purpose)
+
+---
+
+### A. Content & CMS Database
+
+**Database Name:** `glocal_content_db`
+
+**Purpose**
+
+* Pages
+* Blogs
+* News
+* Users
+* Roles & permissions
+* Media library
+
+**Key Tables**
+
+* `pages`
+* `posts`
+* `categories`
+* `media`
+* `users`
+* `roles`
+* `role_permissions`
+
+---
+
+### B. Leads Database (NEW)
+
+**Database Name:** `glocal_leads_db`
+
+**Purpose**
+
+* Store all lead submissions
+* Track source, campaign, and status
+* Enable future CRM or automation integration
+
+**Key Tables**
+
+* `leads`
+* `lead_meta`
+* `lead_status_logs`
+
+**Flow**
+
+1. User submits form
+2. `/submit-form/lead-submit.php` validates input
+3. Data saved directly to `glocal_leads_db`
+4. Optional email notification sent internally
+
+No third-party dependency.
+
+---
+
+### C. Subscribers Database (Separate & Isolated)
+
+**Database Name:** `glocal_subscribers_db`
+
+**Purpose**
+
+* Newsletter subscribers
+* Email opt-ins
+* Marketing communication list
+
+**Key Tables**
+
+* `subscribers`
+* `subscription_logs`
+* `unsubscribe_tokens`
+
+**Benefits**
+
+* GDPR-friendly isolation
+* Easy email tool integration
+* No risk of mixing leads and subscribers
+
+---
+
+## 5. Admin Panel (CMS)
+
+---
+
+### Admin Access
+
+* URL: `/admin`
+* Secure login using sessions
+* Password hashing with `password_hash()`
+
+### Admin Modules
+
+* Page Management
+* Blog & News Management
+* Media Library
+* User & Role Management
+* **Leads Viewer (read-only or managed)**
+* **Subscriber Viewer & export**
+
+---
+
+## 6. Roles & Permission System
+
+---
+
+### Roles
+
+* Super Admin
+* Admin
+* Editor
+* Author
+* Viewer
+
+### Permission Control
+
+Permissions are enforced at:
+
+* Route level
+* Module level
+* UI level
+
+Examples:
+
+* Editors cannot access users
+* Authors can only edit own content
+* Leads access restricted to Admin+
+
+---
+
+## 7. Blog & News Management (Unified)
+
+---
+
+Blogs and News are handled as **content types**, not separate systems.
+
+**Implementation**
+
+* Single `posts` table
+* Column: `post_type`
+
+  * `blog`
+  * `news`
+
+This enables:
+
+* Single admin panel
+* Shared SEO logic
+* Unified media usage
+
+---
+
+## 8. Lead & Subscriber Handling (Final Flow)
+
+---
+
+### Lead Submission Flow
+
+```
+Frontend Form
+   ↓
+lead-submit.php
+   ↓
+glocal_leads_db
+   ↓
+Admin Panel / Email Alert
+```
+
+### Subscriber Flow
+
+```
+Newsletter Form
+   ↓
+subscriber-submit.php
+   ↓
+glocal_subscribers_db
+   ↓
+Email Tool Integration (future)
+```
+
+---
+
+## 9. Security & Performance
+
+---
+
+### Security
+
+* CSRF tokens
+* Input sanitization
+* Prepared SQL queries
+* Role-based access checks
+* Upload validation
+
+### Performance
+
+* No CMS plugin overhead
+* Minimal database queries
+* Optional caching (file / Redis)
+* Faster than WordPress-based setup
+
+---
+
+## 10. Why This Architecture Is Strong
+
+---
+
+* Clean separation of data
+* No vendor lock-in
+* Scales easily to CRM, email tools, analytics
+* Secure by default
+* Easy to maintain for dev teams
+
+---
+
+## 11. Page Editing Strategy (How It Works)
+
+---
+
+To allow easy editing of standard pages (like About Us, Privacy Policy) without touching code:
+
+**1. Database Integration**
+The content for these pages is stored in the `pages` table in the `glocal_content_db`.
+
+**2. Frontend Integration**
+Instead of hardcoded text, the PHP file fetches content dynamically.
+
+**Code Example (Frontend `about-us.php`):**
+```php
+<?php
+// ... includes ...
+$pageData = $cms->getPage('about-us'); // Fetch by slug
+?>
+<div class="content">
+    <h1><?php echo $pageData['title']; ?></h1>
+    <div class="body-text">
+        <?php echo $pageData['content']; // Output HTML from WYSIWYG ?>
+    </div>
+</div>
+```
+
+**3. Admin Editing Experience**
+*   **Step 1**: Admin logs in and goes to **Pages > All Pages**.
+*   **Step 2**: Clicks **Edit** next to "About Us".
+*   **Step 3**: Use the **Rich Text Editor (WYSIWYG)** to modify text, insert images, or fix typos.
+*   **Step 4**: Click **Update** to save changes instantly to the live site.
+
+This hybrid approach keeps the robust custom PHP structure while giving content managers the flexibility they need.

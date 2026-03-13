@@ -1,0 +1,194 @@
+@media only screen and (max-width: 479px) {
+  .desktop_navbar_sec{display:none;}
+  .mobile_navbar_icon{display:block;}
+  
+  .header_navbar_sec .container-fluid {padding-left: 20px; padding-right: 20px;}
+  .header_logo h5{font-size: 17px;}
+  .header_logo h6{font-size: 11px;}
+  .mobile_navbar_icon{text-align:right;float:right;}
+  .header_navbar_sec .row{align-items:center;}
+  .header_navbar_sec{padding-right: 11px;}
+  
+  .header_banner_text{padding-top: 189px; padding-left: 20px;padding-right: 15px;}
+  .header_banner_text h2{font-size: 30px;}
+  .header_banner_text h2 .text_br {display: initial;}
+  .header_banner_text p {font-size: 17px;}
+  .header_banner_sec{height: 517px;}
+  .our_vision_items h1 span {display: initial;}
+  .our_vision_items {width: 100%;}
+  .our_vision_items h6{font-size: 17px;}
+  .our_key_focus_head h3{font-size: 30px;}
+  .our_key_focus_item_text h3{font-size: 20px;}
+  .Making_a_Difference_item h3 span {display: initial;}
+  .our_vision_items h1{font-size: 25px;}
+  .Making_a_Difference_item h3{font-size: 30px;}
+  .Making_a_Difference_bg{height: 320px;}
+  .Services_home_content_text h4{font-size: 23px;}
+  .Services_home_content ul li{min-height: 150px;}
+  .Services_home_content2 ul li{min-height: 150px;}
+  .Impact_banner_bg_head h2{font-size: 40px;}
+  .Impact_banner_bg_head h2::after{height: 32px;}
+  .Impact_banner_bg_sec{padding-top: 30px;}
+  .Impact_banner_element_text h4{font-size: 22px;}
+  .Impact_banner_bg_lis_itms ul li{margin-bottom: 18px; padding: 20px 20px;}
+  .Impact_banner_element_text h4{font-size: 20px;}
+  .footer_logo img{width: 200px;}
+  .footer_logo{margin-bottom: 21px;}
+  .footer_text_box_items h3{font-size: 20px;}
+  .footer_text_box_items h6 a{font-size: 17px;}
+  .footer_text_box_right {padding-top: 45px;}
+  .footer_sec .col-xl-7{order: 2;}
+  .footer_text_box_right{padding-bottom: 27px;}
+  .footer_sec .col-xl-7{padding-right: 0px;}
+  .our_vision_items h2{font-size: 26px;}
+  .about_bwwcs_sec .our_vision_items p {font-size: 16px;}
+  .bwwcs_commitment_box{display: block;}
+  .bwwcs_commitment_text{display: block; padding-left: 0px;}
+  .bwwcs_commitment_list_sec .list-unstyled li{padding: 27px 27px;}
+  .bwwcs_commitment_text p {font-size: 16px;}
+  .Growing_population_box:before{width: 20px; height: 16px;top: 30px;}
+  .Growing_population_box:after{width: 22px; height: 16px;top: 34px;}
+  .Growing_population_box p{font-size: 18px;}
+  .in_situ_bior_head_img {text-align: left;}
+  .in_situ_bior_head_text h2{font-size: 25px;}
+  .in_situ_biorenedia_box_text p {font-size: 17px;}
+  .sewage_treatment_plant_box_text h3{font-size: 24px;}
+  .sewage_treatment_plant_box_text h4{font-size: 18px;}
+  .Growing_population_box{padding-left: 40px; padding-right: 40px;}
+  .contact_forms{padding: 15px; width: 100%;}
+  .heading_common{font-size: 28px;}
+  .contact_forms_head {margin-bottom: 0px;}
+  .btn_btn_default{padding: 8px 25px 8px 25px;font-weight: 600;}
+  
+}
+
+@media screen and (min-device-width: 480px) and (max-device-width: 768px) { 
+      .desktop_navbar_sec{display:none;}
+  .mobile_navbar_icon{display:block;}
+  
+  .header_navbar_sec .container-fluid {padding-left: 20px; padding-right: 20px;}
+  .header_logo h5{font-size: 17px;}
+  .header_logo h6{font-size: 11px;}
+  .mobile_navbar_icon{text-align:right;float:right;}
+  .header_navbar_sec .row{align-items:center;}
+  .header_navbar_sec{padding-right: 11px;}
+  
+  .header_banner_text{padding-top: 189px; padding-left: 30px;padding-right: 30px;}
+  .header_banner_text h2{font-size: 30px;}
+  .header_banner_text h2 .text_br {display: initial;}
+  .header_banner_text p {font-size: 17px;}
+  .header_banner_sec{height: 517px;}
+  .our_vision_items h1 span {display: initial;}
+  .our_vision_items {width: 100%;}
+  .our_vision_items h6{font-size: 17px;}
+  .our_key_focus_head h3{font-size: 30px;}
+  .our_key_focus_item_text h3{font-size: 20px;}
+  .Making_a_Difference_item h3 span {display: initial;}
+  .our_vision_items h1{font-size: 25px;}
+  .Making_a_Difference_item h3{font-size: 30px;}
+  .Making_a_Difference_bg{height: 320px;}
+  .Services_home_content_text h4{font-size: 23px;}
+  .Services_home_content ul li{min-height: 150px;}
+  .Services_home_content2 ul li{min-height: 150px;}
+  .Impact_banner_bg_head h2{font-size: 40px;}
+  .Impact_banner_bg_head h2::after{height: 32px;}
+  .Impact_banner_bg_sec{padding-top: 30px;}
+  .Impact_banner_element_text h4{font-size: 22px;}
+  .Impact_banner_bg_lis_itms ul li{margin-bottom: 18px; padding: 20px 20px;}
+  .Impact_banner_element_text h4{font-size: 20px;}
+  .footer_logo img{width: 200px;}
+  .footer_logo{margin-bottom: 21px;}
+  .footer_text_box_items h3{font-size: 20px;}
+  .footer_text_box_items h6 a{font-size: 17px;}
+  .footer_text_box_right {padding-top: 45px;}
+  .footer_sec .col-xl-7{order: 2;}
+  .footer_text_box_right{padding-bottom: 27px;}
+  .footer_sec .col-xl-7{padding-right: 0px;}
+  .our_vision_items h2{font-size: 26px;}
+  .about_bwwcs_sec .our_vision_items p {font-size: 16px;}
+  .bwwcs_commitment_box{display: block;}
+  .bwwcs_commitment_text{display: block; padding-left: 0px;}
+  .bwwcs_commitment_list_sec .list-unstyled li{padding: 27px 27px;}
+  .bwwcs_commitment_text p {font-size: 16px;}
+  .Growing_population_box:before{width: 20px; height: 16px;top: 30px;}
+  .Growing_population_box:after{width: 22px; height: 16px;top: 34px;}
+  .Growing_population_box p{font-size: 18px;}
+  .in_situ_bior_head_img {text-align: left;}
+  .in_situ_bior_head_text h2{font-size: 25px;}
+  .in_situ_biorenedia_box_text p {font-size: 17px;}
+  .sewage_treatment_plant_box_text h3{font-size: 24px;}
+  .sewage_treatment_plant_box_text h4{font-size: 18px;}
+  .Growing_population_box{padding-left: 40px; padding-right: 40px;}
+  .contact_forms{padding: 15px; width: 100%;}
+  .heading_common{font-size: 28px;}
+  .contact_forms_head {margin-bottom: 0px;}
+  .btn_btn_default{padding: 8px 25px 8px 25px;font-weight: 600;}
+  .our_key_focus_item_text p{font-size: 16px;}
+  .our_key_focus_item {padding: 50px 10px;}
+  
+  
+  
+}
+
+@media screen and (min-device-width: 769px) and (max-device-width: 1024px) { 
+      .desktop_navbar_sec{display:none;}
+  .mobile_navbar_icon{display:block;}
+  
+  .header_navbar_sec .container-fluid {padding-left: 20px; padding-right: 20px;}
+  .header_logo h5{font-size: 17px;}
+  .header_logo h6{font-size: 11px;}
+  .mobile_navbar_icon{text-align:right;float:right;}
+  .header_navbar_sec .row{align-items:center;}
+  .header_navbar_sec{padding-right: 11px;}
+  
+  .header_banner_text{padding-top: 189px; padding-left: 20px;padding-right: 15px;}
+  .header_banner_text h2{font-size: 30px;}
+  .header_banner_text h2 .text_br {display: initial;}
+  .header_banner_text p {font-size: 17px;}
+  .header_banner_sec{height: 517px;}
+  .our_vision_items h1 span {display: initial;}
+  .our_vision_items {width: 100%;}
+  .our_vision_items h6{font-size: 17px;}
+  .our_key_focus_head h3{font-size: 30px;}
+  .our_key_focus_item_text h3{font-size: 20px;}
+  .Making_a_Difference_item h3 span {display: initial;}
+  .our_vision_items h1{font-size: 25px;}
+  .Making_a_Difference_item h3{font-size: 30px;}
+  .Making_a_Difference_bg{height: 320px;}
+  .Services_home_content_text h4{font-size: 23px;}
+  .Services_home_content ul li{min-height: 150px;}
+  .Services_home_content2 ul li{min-height: 150px;}
+  .Impact_banner_bg_head h2{font-size: 40px;}
+  .Impact_banner_bg_head h2::after{height: 32px;}
+  .Impact_banner_bg_sec{padding-top: 30px;}
+  .Impact_banner_element_text h4{font-size: 22px;}
+  .Impact_banner_bg_lis_itms ul li{margin-bottom: 18px; padding: 20px 20px;}
+  .Impact_banner_element_text h4{font-size: 20px;}
+  .footer_logo img{width: 200px;}
+  .footer_logo{margin-bottom: 21px;}
+  .footer_text_box_items h3{font-size: 20px;}
+  .footer_text_box_items h6 a{font-size: 17px;}
+  .footer_text_box_right {padding-top: 45px;}
+  .footer_sec .col-xl-7{order: 2;}
+  .footer_text_box_right{padding-bottom: 27px;}
+  .footer_sec .col-xl-7{padding-right: 0px;}
+  .our_vision_items h2{font-size: 26px;}
+  .about_bwwcs_sec .our_vision_items p {font-size: 16px;}
+  .bwwcs_commitment_box{display: block;}
+  .bwwcs_commitment_text{display: block; padding-left: 0px;}
+  .bwwcs_commitment_list_sec .list-unstyled li{padding: 27px 27px;}
+  .bwwcs_commitment_text p {font-size: 16px;}
+  .Growing_population_box:before{width: 20px; height: 16px;top: 30px;}
+  .Growing_population_box:after{width: 22px; height: 16px;top: 34px;}
+  .Growing_population_box p{font-size: 18px;}
+  .in_situ_bior_head_img {text-align: left;}
+  .in_situ_bior_head_text h2{font-size: 25px;}
+  .in_situ_biorenedia_box_text p {font-size: 17px;}
+  .sewage_treatment_plant_box_text h3{font-size: 24px;}
+  .sewage_treatment_plant_box_text h4{font-size: 18px;}
+  .Growing_population_box{padding-left: 40px; padding-right: 40px;}
+  .contact_forms{padding: 15px; width: 100%;}
+  .heading_common{font-size: 28px;}
+  .contact_forms_head {margin-bottom: 0px;}
+  .btn_btn_default{padding: 8px 25px 8px 25px;font-weight: 600;}
+}

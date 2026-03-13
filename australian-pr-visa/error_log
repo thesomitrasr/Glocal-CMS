@@ -1,0 +1,13 @@
+[30-Jan-2026 10:05:25 UTC] PHP Warning:  Undefined variable $print_r in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit.php on line 22
+[30-Jan-2026 10:05:25 UTC] PHP Fatal error:  Uncaught Error: Value of type null is not callable in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit.php on line 22
+[01-Feb-2026 18:57:56 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
+[22-Feb-2026 08:29:33 UTC] PHP Warning:  file_get_contents(https://www.google.com/recaptcha/api/siteverify?secret=6Lffaw0sAAAAAJa5ReBnXwTq52593B-Avi8mkWMN&amp;response=Canada work &amp;remoteip=152.59.121.35): Failed to open stream: HTTP request failed! HTTP/1.0 400 Bad Request
+ in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit.php on line 26
+[26-Feb-2026 09:26:36 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
+[26-Feb-2026 09:26:39 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
+[26-Feb-2026 09:27:56 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
+[08-Mar-2026 02:33:02 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
+[08-Mar-2026 18:25:56 UTC] PHP Parse error:  syntax error, unexpected identifier "https" in /home/sy34u8s32rxr/public_html/australian-pr-visa/submit-popup.php on line 85
